@@ -1,3 +1,5 @@
+> **Sourccey has launched as an open-source robot!** Meet Sourccey at [vulcanrobotics.ai](https://vulcanrobotics.ai/).
+
 <p align="center">
   <img alt="LeRobot, Hugging Face Robotics Library" src="./media/readme/lerobot-logo-thumbnail.png" width="100%">
 </p>
